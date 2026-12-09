@@ -31,6 +31,3 @@ lathe-recipe-DrinkKegSteel-name = cask (steel)
 lathe-recipe-DrinkKegWood-name = cask (wood)
 lathe-recipe-DrinkKegPlastic-name = cask (plastic)
 
-lathe-recipe-ForkPlastic-name = plastic fork
-lathe-recipe-SpoonPlastic-name = plastic spoon
-lathe-recipe-KnifePlastic-name = plastic knife
