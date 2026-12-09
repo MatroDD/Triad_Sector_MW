@@ -113,6 +113,9 @@
     - FoodCondimentSqueezeBottleClear
     - BucketPaper # Mono
     - PaperCup # Mono
+    - ForkPlastic
+    - KnifePlastic
+    - SpoonPlastic
   ## EVA
     - ClothingOuterEVASuitHydro
     - ClothingOuterEVASuitJanitor
